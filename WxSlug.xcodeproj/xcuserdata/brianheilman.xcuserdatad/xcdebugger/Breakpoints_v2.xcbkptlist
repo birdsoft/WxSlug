@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "98CDC107-F3FE-4C0B-906F-48417CC9140B"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "AD2B983C-2134-4443-80C3-9834D20E165E"
+            shouldBeEnabled = "No"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "WxSlug/TabsViewController.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "41"
+            endingLineNumber = "41"
+            landmarkName = "viewDidLoad()"
+            landmarkType = "7">
+         </BreakpointContent>
+      </BreakpointProxy>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.FileBreakpoint">
+         <BreakpointContent
+            uuid = "10159907-16EA-478B-8190-D332709AB3D6"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            filePath = "WxSlugTests/WxSlugTests.swift"
+            startingColumnNumber = "9223372036854775807"
+            endingColumnNumber = "9223372036854775807"
+            startingLineNumber = "19"
+            endingLineNumber = "19"
+            landmarkName = "testDailyForecastLoad()"
+            landmarkType = "7">
+            <Locations>
+               <Location
+                  uuid = "10159907-16EA-478B-8190-D332709AB3D6 - bb66d396620ea753"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(4) suspend resume partial function for WxSlugTests.WxSlugTests.example() async throws -&gt; ()"
+                  moduleName = "WxSlugTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/brianheilman/Documents/Development/WxSlug/WxSlugTests/WxSlugTests.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "19"
+                  endingLineNumber = "19">
+               </Location>
+               <Location
+                  uuid = "10159907-16EA-478B-8190-D332709AB3D6 - 1fe3ee235a651d52"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(5) suspend resume partial function for WxSlugTests.WxSlugTests.example() async throws -&gt; ()"
+                  moduleName = "WxSlugTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/brianheilman/Documents/Development/WxSlug/WxSlugTests/WxSlugTests.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "19"
+                  endingLineNumber = "19">
+               </Location>
+               <Location
+                  uuid = "10159907-16EA-478B-8190-D332709AB3D6 - 7c6caaac52c07355"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(6) suspend resume partial function for WxSlugTests.WxSlugTests.example() async throws -&gt; ()"
+                  moduleName = "WxSlugTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/brianheilman/Documents/Development/WxSlug/WxSlugTests/WxSlugTests.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "19"
+                  endingLineNumber = "19">
+               </Location>
+               <Location
+                  uuid = "10159907-16EA-478B-8190-D332709AB3D6 - 7c6caaac52c07355"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "(6) suspend resume partial function for WxSlugTests.WxSlugTests.example() async throws -&gt; ()"
+                  moduleName = "WxSlugTests"
+                  usesParentBreakpointCondition = "Yes"
+                  urlString = "file:///Users/brianheilman/Documents/Development/WxSlug/WxSlugTests/WxSlugTests.swift"
+                  startingColumnNumber = "9223372036854775807"
+                  endingColumnNumber = "9223372036854775807"
+                  startingLineNumber = "19"
+                  endingLineNumber = "19">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>
